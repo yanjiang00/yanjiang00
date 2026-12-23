@@ -2,7 +2,7 @@
 
 **AI & Data Engineer · Data Science & Business Analytics Trainee at Wärtsilä Energy** · Helsinki, Finland
 
-M.Sc. Computer Science (University of Helsinki, in progress) · B.Eng. Data Engineering & Artificial Intelligence (Turku UAS, 2026) · [Thesis: Federated Learning for Ischemic Stroke Analysis](https://urn.fi/URN:NBN:fi:amk-202604308587)
+M.Sc. Computer Science (University of Helsinki, in progress) · B.Eng. Data Engineering & Artificial Intelligence (Turku UAS, 2026)
 
 ---
 
@@ -10,19 +10,19 @@ M.Sc. Computer Science (University of Helsinki, in progress) · B.Eng. Data Engi
 
 LLM/RAG applications · Data pipelines & warehouses · Privacy-preserving ML · Real-time prediction systems
 
-**Stack:** Python · SQL · Databricks · Spark · Airflow · Power BI · LangChain · PyTorch · MONAI · Flower · PostgreSQL · MQTT
+**Stack:** Python · SQL · Databricks · Spark · Airflow · Power BI · LangChain · PyTorch · PostgreSQL
 
 ---
 
 ### Selected Work
 
-🧠 **Federated Learning for Stroke Segmentation** — 3D ResUNet trained across 3 simulated clients for 100 rounds (PyTorch · MONAI · Flower · CUDA) without sharing raw medical images; ISLES 2022 data. [Read the thesis](https://urn.fi/URN:NBN:fi:amk-202604308587)
+🧠 **Federated Learning for Stroke Segmentation** — privacy-preserving deep learning across simulated hospital clients, without sharing raw medical images.
 
-💬 **RAG Analytics Chatbot @ Wärtsilä** — Databricks-based internal chatbot with 30+ analysis tools over customer feedback, sales and account data; cut recurring stakeholder analysis prep from weeks to ~10 minutes.
+💬 **RAG Analytics Chatbot @ Wärtsilä** — internal chatbot with 30+ analysis tools; cut stakeholder analysis prep from weeks to ~10 minutes.
 
-🚢 **Vessel Tracking & Prediction** — real-time AIS data via MQTT → PostgreSQL, Random Forest predicting vessel movements 30 minutes ahead, refreshed every 5 minutes, served via REST API + dashboard.
+🚢 **Vessel Tracking & Prediction** — real-time AIS data pipeline predicting vessel movements 30 minutes ahead.
 
-📊 **Also** — legal-document RAG (Qdrant · LangChain · Ollama), MongoDB→ClickHouse warehouse with Airflow ETL (−75% failed pipeline runs), Power BI dashboards, bank-marketing ML (ROC-AUC 0.901).
+📊 **Also** — legal-document RAG, data warehouse ETL, Power BI dashboards, ML modelling.
 
 ---
 
