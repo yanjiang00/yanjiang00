@@ -16,7 +16,7 @@ LLM/RAG applications · Data pipelines & warehouses · Privacy-preserving ML · 
 
 ### Selected Work
 
-🧠 **Federated Learning for Stroke Segmentation** — 3D ResUNet trained across 3 simulated clients for 100 rounds (PyTorch · MONAI · Flower · CUDA) without sharing raw medical images; AISD 397 CT scans + ISLES 2024 multi-center data. [Read the thesis](https://urn.fi/URN:NBN:fi:amk-202604308587)
+🧠 **Federated Learning for Stroke Segmentation** — 3D ResUNet trained across 3 simulated clients for 100 rounds (PyTorch · MONAI · Flower · CUDA) without sharing raw medical images; ISLES 2022 data. [Read the thesis](https://urn.fi/URN:NBN:fi:amk-202604308587)
 
 💬 **RAG Analytics Chatbot @ Wärtsilä** — Databricks-based internal chatbot with 30+ analysis tools over customer feedback, sales and account data; cut recurring stakeholder analysis prep from weeks to ~10 minutes.
 
