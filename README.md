@@ -18,6 +18,8 @@ LLM/RAG applications · Data pipelines & warehouses · Privacy-preserving ML · 
 
 🧠 **Federated Learning for Stroke Segmentation** — privacy-preserving deep learning across simulated hospital clients, without sharing raw medical images.
 
+💬 **RAG Analytics Chatbot** — internal chatbot with 30+ analysis tools; cut stakeholder analysis prep from weeks to ~10 minutes.
+
 🚢 **Vessel Tracking & Prediction** — real-time AIS data pipeline predicting vessel movements 30 minutes ahead.
 
 📊 **Also** — legal-document RAG, data warehouse ETL, Power BI dashboards, ML modelling.
